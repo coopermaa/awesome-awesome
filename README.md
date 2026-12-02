@@ -267,6 +267,7 @@ awesome-awesome
 - [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
 - [awesome-AI-books](https://github.com/zslucky/awesome-AI-books)
 - [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
 - [awesome-machine-learning-cn](https://github.com/jobbole/awesome-machine-learning-cn)
 - [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow)
 - [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) *(Neural networks)*
